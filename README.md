@@ -1,5 +1,7 @@
 # PaySlice
 
+*[English version](README.en.md)*
+
 App Android per gestire conti, transazioni e categorie di spesa, con conversione di valuta (tassi BCE) e sincronizzazione su Firebase.
 
 Progetto universitario del gruppo **Bug Buster**:
